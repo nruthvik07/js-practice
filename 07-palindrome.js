@@ -1,6 +1,6 @@
 "use strict";
 
-const word = "racecar";
+const word = "Racecar";
 const n = word.length;
 
 if (n === 0) {
